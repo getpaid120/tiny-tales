@@ -1,5 +1,5 @@
 {
-  "total_videos": 128,
+  "total_videos": 129,
   "videos": [
     {
       "date": "2026-07-26",
@@ -1024,9 +1024,17 @@
       "theme": "A warm story about starlight",
       "uploaded": false,
       "video_id": null
+    },
+    {
+      "date": "2026-11-29",
+      "title": "\ud83c\udf1f Pip the penguin saw a baby seal stuck on an ice block",
+      "category": "morals",
+      "theme": "A short moral story about forgiveness",
+      "uploaded": false,
+      "video_id": null
     }
   ],
-  "current_streak": 17,
-  "last_upload": "2026-11-28",
+  "current_streak": 18,
+  "last_upload": "2026-11-29",
   "created": "2026-07-26T10:02:44.780533"
 }
