@@ -1,5 +1,5 @@
 {
-  "total_videos": 146,
+  "total_videos": 147,
   "videos": [
     {
       "date": "2026-07-26",
@@ -1168,9 +1168,17 @@
       "theme": "A short fairy tale about a kind princess",
       "uploaded": false,
       "video_id": null
+    },
+    {
+      "date": "2026-12-18",
+      "title": "\ud83c\udf1f Daisy agreed to water her neighbor's plants",
+      "category": "morals",
+      "theme": "A short moral story about being humble",
+      "uploaded": false,
+      "video_id": null
     }
   ],
-  "current_streak": 2,
-  "last_upload": "2026-12-17",
+  "current_streak": 3,
+  "last_upload": "2026-12-18",
   "created": "2026-07-26T10:02:44.780533"
 }
