@@ -1,5 +1,5 @@
 {
-  "total_videos": 152,
+  "total_videos": 153,
   "videos": [
     {
       "date": "2026-07-26",
@@ -1216,9 +1216,17 @@
       "theme": "A snug bedtime story about blankies",
       "uploaded": false,
       "video_id": null
+    },
+    {
+      "date": "2026-12-24",
+      "title": "\ud83e\uddda Ember the dragon loved to bake cookies, not breathe fire",
+      "category": "fairy_tales",
+      "theme": "A short fairy tale about a secret garden",
+      "uploaded": false,
+      "video_id": null
     }
   ],
-  "current_streak": 8,
-  "last_upload": "2026-12-23",
+  "current_streak": 9,
+  "last_upload": "2026-12-24",
   "created": "2026-07-26T10:02:44.780533"
 }
